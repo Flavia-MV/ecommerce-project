@@ -1,0 +1,9 @@
+# Ignore DuckDB database files
+*.db
+*.duckdb
+brazil_ecom
+*.wal
+
+# Ignore raw data files
+data/
+*.csv
